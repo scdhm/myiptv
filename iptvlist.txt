@@ -410,7 +410,7 @@ DW德国之声,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live071
 戏剧免费看1,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-live010
 镜电视新闻,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv075
 
-咪咕视频,#genre#,HOST={"cache.ott.fifalive.itv.cmvideo.cn":"base-v4v6-cm-miguvideo.e.cdn.chinamobile.com"}
+咪咕视频,#genre#
 睛彩广场舞,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989
 睛彩青少,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989
 睛彩竞技,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989

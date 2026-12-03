@@ -195,6 +195,23 @@ BesTV4K记录,http://www.rongrong.me:14022/rtp/233.18.204.170:5140
 华数电影4K,http://17782331118.top:8188/rtp/235.254.198.102:7980
 华数电影4K,http://17782331118.top:8188/rtp/235.254.199.102:7980
 
+辽宁卫视4k,http://www.smilehome.top:4022/rtp/225.0.4.115:7980
+辽宁卫视4k,http://www.smilehome.top:4022/rtp/225.0.4.115:7980
+重庆卫视4k,http://www.smilehome.top:4022/rtp/225.0.4.116:7980
+江西卫视4k,http://www.smilehome.top:4022/rtp/225.0.4.117:7980
+天津卫视4K,http://www.smilehome.top:4022/rtp/225.0.4.118:7980
+贵州卫视4k,http://www.smilehome.top:4022/rtp/225.0.4.114:7980
+CCTV4K,http://192.187.124.34:81/live/cctv4ka.m3u8
+CCTV164K,http://192.187.124.34:81/live/cctv164k.m3u8
+湖南卫视4K,http://192.187.124.34:81/live/hnws4k.m3u8
+深圳卫视4K,http://192.187.124.34:81/live/szws4k.m3u8
+江苏卫视4K,http://192.187.124.34:81/live/jsws4k.m3u8
+浙江卫视4K,http://192.187.124.34:81/live/zjws4k.m3u8
+四川卫视4K,http://192.187.124.34:81/live/scws4k.m3u8
+山东卫视4K,http://192.187.124.34:81/live/sdws4k.m3u8
+东方卫视4K,http://192.187.124.34:81/live/dfws4k.m3u8
+广东卫视4K,http://192.187.124.34:81/live/gdws4k.m3u8
+
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 
 卫视频道,#genre#
@@ -425,6 +442,10 @@ Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c19
 五星体育,http://192.151.150.154/live/wxtyhd.m3u8
 五星体育,https://sss-ysp.mxing.cc.cd/sh_wuxingtiyu/playlist.m3u8
 五星体育,http://1.15.41.36/difang/shws.php?id=1605
+五星体育,http://www.rongrong.me:14022/rtp/233.18.204.58:5140
+五星体育,http://www.wjyu.top:4022/rtp/233.18.204.58:5140
+五星体育,http://www.kooca.cn:5140/上海文广/五星体育?cors
+五星体育,http://www.yyf1991.top:9999/rtp/233.18.204.58:5140
 新纪实,https://sss-ysp.mxing.cc.cd/sh_xinjishi/playlist.m3u8
 
 浙江地区,#genre#
@@ -584,6 +605,8 @@ momo'tv,rtmp://f13h.mine.nu/sat/tv761
 凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
 凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+凤凰中文,http://wp.shangea.top:40065/rtp/239.11.0.153:5140
+凤凰资讯,http://wp.shangea.top:40065/rtp/239.11.0.154:5140
 
 World,#genre#
 大立电视台,http://www.dalitv.com.tw:4568/live/dali/index.m3u8

@@ -92,7 +92,6 @@ CCTV12,http://www.frankgb.cn:4022/udp/239.49.8.55:9822
 CCTV15,http://www.frankgb.cn:4022/udp/239.49.0.128:8000
 CCTV17,http://www.frankgb.cn:4022/udp/239.49.8.52:9810
 
-#四川移动央视
 CCTV1综合,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.65:5140
 CCTV2财经,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.108:5140
 CCTV3综艺,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.101:5140
@@ -235,9 +234,6 @@ CCTV164K,http://192.187.124.34:81/live/cctv164k.m3u8
 东方卫视4K,http://192.187.124.34:81/live/dfws4k.m3u8
 广东卫视4K,http://192.187.124.34:81/live/gdws4k.m3u8
 
-
-
-#四川移动卫视4K
 北京卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.10.0.91:5140
 北京卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.10.0.92:5140
 深圳卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.10.0.93:5140
@@ -248,7 +244,26 @@ CCTV164K,http://192.187.124.34:81/live/cctv164k.m3u8
 江苏卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.88:5140
 浙江卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.89:5140
 东方卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.90:5140
-山东卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.91:5140Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
+山东卫视4K,http://ai.xiaoshudiao.top:10086/rtp/239.11.0.91:5140
+
+东方卫视4K,http://180.165.10.170:9988/udp/233.18.204.224:5140
+北京卫视4K,http://180.165.10.170:9988/udp/233.18.204.209:5140
+四川卫视4K,http://180.165.10.170:9988/udp/233.18.204.225:5140
+多彩文体4K,http://180.165.10.170:9988/udp/233.18.204.115:5140
+多彩文体4K,http://180.165.10.170:9988/udp/233.18.204.205:5140
+天津卫视4K,http://180.165.10.170:9988/udp/233.18.204.233:5140
+山东卫视4K,http://180.165.10.170:9988/udp/233.18.204.228:5140
+广东卫视4K,http://180.165.10.170:9988/udp/233.18.204.218:5140
+江苏卫视4K,http://180.165.10.170:9988/udp/233.18.204.226:5140
+江西卫视4K,http://180.165.10.170:9988/udp/233.18.204.234:5140
+浙江卫视4K,http://180.165.10.170:9988/udp/233.18.204.229:5140
+深圳卫视4K,http://180.165.10.170:9988/udp/233.18.204.219:5140
+湖南卫视4K,http://180.165.10.170:9988/udp/233.18.204.227:5140
+贵州卫视4K,http://180.165.10.170:9988/udp/233.18.204.237:5140
+辽宁卫视4K,http://180.165.10.170:9988/udp/233.18.204.235:5140
+重庆卫视4K,http://180.165.10.170:9988/udp/233.18.204.236:5140
+
+Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 
 卫视频道,#genre#
 山西卫视,http://60.223.94.230:9003/hls/16/index.m3u8
